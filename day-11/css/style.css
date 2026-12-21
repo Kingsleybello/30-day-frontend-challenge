@@ -1,0 +1,20 @@
+
+#title {
+  color: red;
+} 
+
+.heading{
+    color:green;
+}
+h1{
+    color: blue;
+}
+.heading{
+    color:orange;
+}
+
+body{
+   color:#1f2937; 
+   font-family: arial sans-serif;
+   border: 4px solid #0b2a6b 
+}
