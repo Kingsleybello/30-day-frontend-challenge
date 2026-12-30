@@ -1,0 +1,57 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f7fb;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+.card {
+  width: 320px;
+  margin: 40px auto;          /* Outside space: 40px top/bottom, auto centers left/right */
+  padding: 24px;              /* Inside space between content and border */
+  border: 1px solid #c5d0e3;  /* Outer outline */
+  border-radius: 12px;
+  background-color: white;
+  text-align: center;
+}
+
+
+.card img {
+  display: block;
+  max-width: 100%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;          /* Prevents stretching if photo isn't a perfect square */
+  border-radius: 50%;
+  margin: 0 auto 16px auto;   /* Centers image and adds space below */
+}
+
+.card h2 {
+  color: #1758b7;
+  margin: 0 0 8px 0;
+}
+
+.card p {
+  margin: 0 0 20px 0;
+}
+
+.links a {
+  display: inline-block;      /* Try changing this to: inline, then block */
+  padding: 8px 12px;
+  margin: 4px;
+  background-color: #1758b7;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.hidden-note {
+  display: none;              /* Completely hides the element */
+}
